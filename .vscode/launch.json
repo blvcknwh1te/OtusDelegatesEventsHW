@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dotnet Launch (External Terminal)",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/OtusDelegatesEvents/OtusDelegatesEvents.csproj",
+            "console": "externalTerminal",
+            "stopAtEntry": false
+        }
+    ]
+}
